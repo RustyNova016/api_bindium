@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.6.0](https://github.com/RustyNova016/api_bindium/compare/v0.5.3...v0.6.0) - 2026-11-30
+
+### Added
+
+- add tracing to retry
+
+### Other
+
+- *(deps)* lock file maintenance
+- *(deps)* update rust crate hotpath to 0.33.0
+- change httpbin endpoint
+
 ## [0.5.3](https://github.com/RustyNova016/api_bindium/compare/v0.5.2...v0.5.3) - 2026-09-16
 
 ### Added
